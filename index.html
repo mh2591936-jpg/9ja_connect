@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#102b46" />
+<title>9ja Connect — Real connections. Meaningful moments.</title>
+<style>
+:root{--navy:#102b46;--navy2:#183c5d;--teal:#1a9b8a;--gold:#e9b95e;--ink:#172536;--muted:#718096;--bg:#f4f7fa;--line:#e5ebf0;--white:#fff;--soft:#eaf5f3;--shadow:0 12px 32px rgba(16,43,70,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.shell{min-height:100vh}.topbar{height:70px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1180px)/2));position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #102b4620}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:-.4px}.brandmark{width:38px;height:38px;border-radius:12px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:19px}.brand small{display:block;font-size:10px;letter-spacing:1.2px;color:#b8c8d8;font-weight:600}.top-actions{display:flex;gap:10px;align-items:center}.avatar{width:36px;height:36px;border-radius:50%;background:#d9ece8;color:#14695e;display:grid;place-items:center;font-weight:800}.btn{padding:10px 15px;border-radius:11px;background:var(--teal);color:#fff;font-weight:700}.btn.secondary{background:#edf3f7;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #d4e0e8;color:var(--navy)}.layout{max-width:1180px;margin:26px auto;padding:0 20px;display:grid;grid-template-columns:225px minmax(0,1fr) 255px;gap:22px}.sidebar,.rightbar{align-self:start;position:sticky;top:92px}.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.side-nav{padding:12px}.navitem{width:100%;display:flex;align-items:center;gap:12px;padding:12px;border-radius:11px;background:transparent;color:#536579;text-align:left;font-weight:650;margin:2px 0}.navitem span{font-size:18px;width:22px;text-align:center}.navitem.active{background:#eaf5f3;color:#13786d}.side-note{padding:16px;margin-top:14px;color:#667789;font-size:12px}.main{min-width:0}.welcome{background:linear-gradient(120deg,#102b46,#1c5368);color:#fff;border-radius:19px;padding:25px 27px;margin-bottom:18px;position:relative;overflow:hidden}.welcome:after{content:"♡";position:absolute;right:28px;top:-36px;font-size:170px;color:#ffffff12}.welcome h1{margin:0 0 5px;font-size:25px;letter-spacing:-.7px}.welcome p{margin:0;color:#d4e1eb;max-width:500px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;color:#b7d8d3;font-weight:800}.section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section-head h2{font-size:17px;margin:0}.muted{color:var(--muted)}.feed-card{padding:18px;margin-bottom:14px}.post-head{display:flex;gap:11px;align-items:center}.personpic{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#f1d8b5,#c4e4df);display:grid;place-items:center;font-weight:800;color:#24435a}.post-head strong{display:block}.post-head small{color:var(--muted)}.post-text{margin:14px 0;color:#33475b}.post-image{height:180px;border-radius:13px;background:linear-gradient(120deg,#c9e2dd,#f5e6cf);display:grid;place-items:center;color:#1d5c56;font-size:35px;margin:12px 0}.post-actions{display:flex;gap:10px;border-top:1px solid var(--line);padding-top:12px}.post-actions button{background:transparent;color:#617386;padding:6px 9px;border-radius:8px}.post-actions button:hover{background:#f0f5f7}.right-card{padding:16px;margin-bottom:14px}.right-card h3{font-size:14px;margin:0 0 12px}.suggestion{display:flex;align-items:center;gap:9px;margin:12px 0}.suggestion .personpic{width:34px;height:34px;font-size:12px}.suggestion div:nth-child(2){flex:1;font-size:12px}.suggestion small{display:block;color:var(--muted)}.mini-btn{background:#eaf5f3;color:#13786d;border-radius:8px;padding:7px 10px;font-weight:700;font-size:12px}.safety{background:#fff9eb;border:1px solid #f2dfb7;color:#72551c;padding:13px;border-radius:12px;font-size:12px}.page{display:none}.page.active{display:block}.page-title{margin:4px 0 4px;font-size:24px}.page-sub{margin:0 0 18px;color:var(--muted)}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.feature{padding:18px}.feature .ico{width:42px;height:42px;border-radius:13px;background:#eaf5f3;display:grid;place-items:center;font-size:20px;margin-bottom:12px}.feature h3{margin:0 0 5px;font-size:15px}.feature p{margin:0 0 14px;color:var(--muted);font-size:13px}.profile-card{padding:20px;display:flex;align-items:center;gap:15px;margin-bottom:15px}.profile-large{width:68px;height:68px;border-radius:20px;background:#d9ece8;display:grid;place-items:center;font-size:24px;color:#14695e;font-weight:800}.profile-card h2{margin:0}.profile-card p{margin:3px 0;color:var(--muted)}.field{display:block;margin:12px 0}.field label{display:block;font-weight:700;font-size:12px;margin-bottom:6px;color:#536579}.field input,.field textarea,.field select{width:100%;border:1px solid #dce5eb;border-radius:10px;padding:11px 12px;background:#fff;outline:none}.field textarea{min-height:95px;resize:vertical}.chat-row{padding:14px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}.chat-row:last-child{border:0}.chat-row .detail{flex:1}.chat-row small{display:block;color:var(--muted)}.tag{display:inline-block;background:#edf4f8;color:#526a7e;border-radius:20px;padding:4px 9px;font-size:11px;font-weight:700;margin:3px}.empty{padding:28px;text-align:center;color:var(--muted)}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#102b46;color:white;padding:12px 17px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:30}.mobile-nav{display:none}
+@media(max-width:950px){.layout{grid-template-columns:190px minmax(0,1fr)}.rightbar{display:none}}
+@media(max-width:680px){.topbar{height:62px;padding:0 15px}.brand{font-size:17px}.top-actions .btn{display:none}.layout{display:block;margin:15px auto;padding:0 13px 82px}.sidebar{display:none}.welcome{padding:21px}.welcome h1{font-size:22px}.grid2{grid-template-columns:1fr}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);z-index:15;justify-content:space-around;padding:7px 3px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -5px 20px #102b4610}.mobile-nav button{background:transparent;color:#718096;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px}.mobile-nav button span{font-size:19px}.mobile-nav button.active{color:#13786d;font-weight:800}.page-title{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <div class="brand"><div class="brandmark">♡</div><div>9ja Connect<small>REAL CONNECTIONS. MEANINGFUL MOMENTS.</small></div></div>
+  <div class="top-actions"><button class="btn secondary" onclick="showToast('Notifications are a demo feature in this prototype.')">♧ Notifications</button><div class="avatar">M</div></div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="panel side-nav" id="sideNav">
+      <button class="navitem active" data-page="home"><span>⌂</span> Home</button>
+      <button class="navitem" data-page="discover"><span>⌕</span> Discover</button>
+      <button class="navitem" data-page="messages"><span>▤</span> Messages</button>
+      <button class="navitem" data-page="couple"><span>♡</span> Couple Space</button>
+      <button class="navitem" data-page="studio"><span>✧</span> Proposal Studio</button>
+      <button class="navitem" data-page="community"><span>◎</span> Community</button>
+      <button class="navitem" data-page="profile"><span>◉</span> My Profile</button>
+      <button class="navitem" data-page="safety"><span>⚑</span> Safety & Privacy</button>
+    </div>
+    <div class="panel side-note">A thoughtful space for adults to meet, connect and celebrate meaningful moments.</div>
+  </aside>
+  <main class="main">
+    <section class="page active" id="home">
+      <div class="welcome"><div class="eyebrow">WELCOME TO YOUR COMMUNITY</div><h1>Real connections start here.</h1><p>Meet people who share your interests, nurture relationships and make every moment count.</p></div>
+      <div class="section-head"><h2>Your community</h2><button class="mini-btn" onclick="navigate('discover')">Explore people →</button></div>
+      <article class="card feed-card">
+        <div class="post-head"><div class="personpic">ZA</div><div><strong>Zainab A.</strong><small>Kaduna · 2 hours ago</small></div></div>
+        <p class="post-text">A good connection starts with kindness, honest communication and the willingness to understand one another. 🌿</p>
+        <div class="post-image">🌿 &nbsp; Good energy only</div>
+        <div class="post-actions"><button onclick="likePost(this)">♡ Like</button><button onclick="showToast('Comments are coming in the connected version.')">▢ Comment</button><button onclick="showToast('Share link copied in the demo.')">↗ Share</button></div>
+      </article>
+      <article class="card feed-card">
+        <div class="post-head"><div class="personpic">IK</div><div><strong>Ibrahim K.</strong><small>Abuja · Yesterday</small></div></div>
+        <p class="post-text">What is one small thing that makes you feel appreciated?</p>
+        <div class="post-actions"><button onclick="likePost(this)">♡ Like</button><button onclick="showToast('Comments are coming in the connected version.')">▢ Comment</button><button onclick="showToast('Share link copied in the demo.')">↗ Share</button></div>
+      </article>
+    </section>
+
+    <section class="page" id="discover">
+      <h1 class="page-title">Discover</h1><p class="page-sub">Find people and communities through shared interests.</p>
+      <div class="card feature" style="margin-bottom:14px"><div class="field"><label>Search by name or interest</label><input id="searchPeople" placeholder="Try reading, design, travel..." oninput="filterPeople()"></div><div><span class="tag">Books</span><span class="tag">Faith</span><span class="tag">Technology</span><span class="tag">Travel</span><span class="tag">Creative arts</span></div></div>
+      <div id="peopleList" class="grid2">
+        <div class="card feature person" data-search="zainab kaduna books design"><div class="personpic">ZA</div><h3>Zainab A.</h3><p>Kaduna · Books & design</p><button class="btn" onclick="connect(this)">Connect</button></div>
+        <div class="card feature person" data-search="ibrahim abuja technology football"><div class="personpic">IK</div><h3>Ibrahim K.</h3><p>Abuja · Technology & football</p><button class="btn" onclick="connect(this)">Connect</button></div>
+        <div class="card feature person" data-search="amara lagos travel photography"><div class="personpic">AO</div><h3>Amara O.</h3><p>Lagos · Travel & photography</p><button class="btn" onclick="connect(this)">Connect</button></div>
+        <div class="card feature person" data-search="tunde ibadan music entrepreneurship"><div class="personpic">TA</div><h3>Tunde A.</h3><p>Ibadan · Music & entrepreneurship</p><button class="btn" onclick="connect(this)">Connect</button></div>
+      </div>
+    </section>
+
+    <section class="page" id="messages">
+      <h1 class="page-title">Messages</h1><p class="page-sub">Keep conversations respectful and meaningful.</p>
+      <div class="card">
+        <div class="chat-row"><div class="personpic">ZA</div><div class="detail"><strong>Zainab A.</strong><small>Thanks for connecting! What are you reading lately?</small></div><small>10:42</small></div>
+        <div class="chat-row"><div class="personpic">IK</div><div class="detail"><strong>Ibrahim K.</strong><small>That sounds interesting.</small></div><small>Yesterday</small></div>
+        <div class="chat-row"><div class="personpic">AO</div><div class="detail"><strong>Amara O.</strong><small>Shared a travel recommendation</small></div><small>Mon</small></div>
+      </div>
+      <div class="card feature" style="margin-top:14px"><div class="field"><label>Demo message composer</label><textarea id="messageText" placeholder="Write a respectful message..."></textarea></div><button class="btn" onclick="sendMessage()">Send demo message</button></div>
+    </section>
+
+    <section class="page" id="couple">
+      <h1 class="page-title">Couple Space</h1><p class="page-sub">A private place for two consenting adults to celebrate their journey.</p>
+      <div class="welcome"><div class="eyebrow">YOUR SHARED SPACE</div><h1>Make room for meaningful moments.</h1><p>Build a shared timeline, remember special dates and keep memories together.</p></div>
+      <div class="grid2">
+        <div class="card feature"><div class="ico">📅</div><h3>Special dates</h3><p>Keep track of anniversaries, birthdays and plans.</p><button class="btn secondary" onclick="showToast('Date reminders will be available after account setup.')">Add a date</button></div>
+        <div class="card feature"><div class="ico">📸</div><h3>Shared memories</h3><p>Create a private timeline of moments that matter.</p><button class="btn secondary" onclick="showToast('Memory uploads need secure cloud storage.')">Add memory</button></div>
+        <div class="card feature"><div class="ico">📝</div><h3>Relationship journal</h3><p>Save reflections and milestones in one private place.</p><button class="btn secondary" onclick="showToast('Your private journal will be enabled with your account.')">Open journal</button></div>
+        <div class="card feature"><div class="ico">🎯</div><h3>Shared goals</h3><p>Set thoughtful goals and celebrate progress together.</p><button class="btn secondary" onclick="showToast('Shared goals are a planned feature.')">Set a goal</button></div>
+      </div>
+    </section>
+
+    <section class="page" id="studio">
+      <h1 class="page-title">Proposal Studio</h1><p class="page-sub">Create a thoughtful digital experience for someone special.</p>
+      <div class="card feature">
+        <div class="ico">✧</div><h3>Create a digital surprise</h3><p>Draft a personal message and turn it into a shareable proposal page. Make sure the recipient can respond freely and comfortably.</p>
+        <div class="field"><label>Experience title</label><input id="proposalTitle" placeholder="A question from the heart"></div>
+        <div class="field"><label>Personal message</label><textarea id="proposalMessage" placeholder="Write something genuine and thoughtful..."></textarea></div>
+        <div class="field"><label>Recipient's name (optional)</label><input id="recipient" placeholder="Name"></div>
+        <button class="btn" onclick="previewProposal()">Preview my page</button>
+      </div>
+      <div id="proposalPreview" class="card feature" style="display:none;margin-top:14px;text-align:center;background:#f8fbfc"><div style="font-size:30px">♡</div><h2 id="previewTitle"></h2><p id="previewMessage"></p><strong id="previewRecipient"></strong></div>
+    </section>
+
+    <section class="page" id="community">
+      <h1 class="page-title">Community</h1><p class="page-sub">Find your people around shared interests and positive conversations.</p>
+      <div class="grid2">
+        <div class="card feature"><div class="ico">📚</div><h3>Readers' Corner</h3><p>Books, learning and recommendations.</p><span class="tag">1.2k members</span><button class="btn secondary" onclick="joinGroup(this)">Join community</button></div>
+        <div class="card feature"><div class="ico">💡</div><h3>Ideas & Innovation</h3><p>Technology, careers and entrepreneurship.</p><span class="tag">860 members</span><button class="btn secondary" onclick="joinGroup(this)">Join community</button></div>
+        <div class="card feature"><div class="ico">🌍</div><h3>Travel & Culture</h3><p>Explore places, traditions and experiences.</p><span class="tag">2.4k members</span><button class="btn secondary" onclick="joinGroup(this)">Join community</button></div>
+        <div class="card feature"><div class="ico">🎨</div><h3>Creative Studio</h3><p>Art, photography, design and storytelling.</p><span class="tag">740 members</span><button class="btn secondary" onclick="joinGroup(this)">Join community</button></div>
+      </div>
+    </section>
+
+    <section class="page" id="profile">
+      <h1 class="page-title">My Profile</h1><p class="page-sub">Choose what you share. You control your profile visibility.</p>
+      <div class="card profile-card"><div class="profile-large">M</div><div><h2>Musa</h2><p>Nigeria · New member</p><span class="tag">Profile preview</span></div></div>
+      <div class="card feature">
+        <div class="field"><label>Display name</label><input value="Musa" id="displayName"></div>
+        <div class="field"><label>About me</label><textarea placeholder="Share a little about your interests..."></textarea></div>
+        <div class="field"><label>Interests</label><input placeholder="e.g. reading, technology, travel"></div>
+        <button class="btn" onclick="showToast('Profile changes saved in this local demo only.')">Save profile</button>
+      </div>
+    </section>
+
+    <section class="page" id="safety">
+      <h1 class="page-title">Safety & Privacy</h1><p class="page-sub">Your boundaries matter. Manage your experience and get help when needed.</p>
+      <div class="card feature">
+        <h3>Privacy controls</h3>
+        <p>In the production app, these settings will control who can find your profile, send messages and view shared content.</p>
+        <label class="field"><input type="checkbox" checked> Allow people to find my profile</label>
+        <label class="field"><input type="checkbox"> Only accept messages from connections</label>
+        <label class="field"><input type="checkbox" checked> Show my general location (city only)</label>
+        <button class="btn" onclick="showToast('Privacy preferences saved locally in this demo.')">Save preferences</button>
+      </div>
+      <div class="card feature" style="margin-top:14px"><h3>Community safety</h3><p>Block or report accounts that harass, impersonate, threaten or violate community rules. Never share passwords, financial details or private documents with strangers.</p><button class="btn secondary" onclick="showToast('Safety report flow will be connected to moderation tools.')">Report a concern</button> <button class="btn outline" onclick="showToast('Block list will appear here in the full app.')">Manage blocked accounts</button></div>
+      <div class="safety" style="margin-top:14px"><strong>Adults-only platform</strong><br>9ja Connect is designed for people aged 18 and above. The production service must include robust age assurance, clear consent rules, reporting, human moderation and a process for handling appeals.</div>
+    </section>
+  </main>
+  <aside class="rightbar">
+    <div class="card right-card"><h3>People you may like</h3>
+      <div class="suggestion"><div class="personpic">AO</div><div><strong>Amara O.</strong><small>Travel · Lagos</small></div><button class="mini-btn" onclick="showToast('Connection request sent in demo.')">+</button></div>
+      <div class="suggestion"><div class="personpic">TA</div><div><strong>Tunde A.</strong><small>Music · Ibadan</small></div><button class="mini-btn" onclick="showToast('Connection request sent in demo.')">+</button></div>
+      <button class="mini-btn" style="width:100%;margin-top:8px" onclick="navigate('discover')">See everyone</button>
+    </div>
+    <div class="card right-card"><h3>Popular communities</h3><p><span class="tag">Readers' Corner</span><span class="tag">Ideas & Innovation</span><span class="tag">Travel & Culture</span></p><button class="mini-btn" onclick="navigate('community')">Explore groups →</button></div>
+    <div class="safety"><strong>Stay safe online</strong><br>Take your time, respect boundaries and report suspicious behaviour. Never send money to someone you have not independently verified.</div>
+  </aside>
+</div>
+<nav class="mobile-nav">
+  <button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="discover"><span>⌕</span>Discover</button><button data-page="messages"><span>▤</span>Messages</button><button data-page="couple"><span>♡</span>Couple</button><button data-page="profile"><span>◉</span>Profile</button>
+</nav>
+<div class="toast" id="toast"></div>
+</div>
+<script>
+function navigate(page){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ const target=document.getElementById(page); if(target) target.classList.add('active');
+ document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600)}
+function likePost(btn){btn.textContent=btn.textContent.includes('Liked')?'♡ Like':'♥ Liked';}
+function connect(btn){btn.textContent='Requested';btn.disabled=true;btn.style.opacity='.7';}
+function joinGroup(btn){btn.textContent=btn.textContent==='Joined'?'Join community':'Joined';}
+function filterPeople(){const q=document.getElementById('searchPeople').value.toLowerCase();document.querySelectorAll('.person').forEach(p=>p.style.display=p.dataset.search.includes(q)?'block':'none');}
+function sendMessage(){const v=document.getElementById('messageText').value.trim();if(!v){showToast('Write a message first.');return}showToast('Demo message ready. Messaging needs secure accounts and backend storage.');document.getElementById('messageText').value='';}
+function previewProposal(){const title=document.getElementById('proposalTitle').value.trim()||'A question from the heart';const msg=document.getElementById('proposalMessage').value.trim();const who=document.getElementById('recipient').value.trim();if(!msg){showToast('Add a personal message to preview your page.');return}document.getElementById('previewTitle').textContent=title;document.getElementById('previewMessage').textContent=msg;document.getElementById('previewRecipient').textContent=who?('For '+who):'';document.getElementById('proposalPreview').style.display='block';}
+</script>
+</body></html>
